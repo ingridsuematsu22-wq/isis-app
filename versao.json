@@ -1,7 +1,1 @@
-{
- "codigo": 5,
- "nome": "0.5.0",
- "arquivo": "Isis-0.5.0.apk",
- "sha256": "e2513e49c12e8e6824aab191bce3860dc2148f4b3de75e08b9056237dec27928",
- "novidades": "Agora posso resumir e responder as mensagens dos aplicativos que você escolher. Ligue em Ajustes, Mensagens."
-}
+{"codigo": 6, "nome": "0.5.1", "arquivo": "Isis-0.5.1.apk", "sha256": "49077ae9c6a7347091db1552b7cccbd4edab2167c9c1826dc90e7f24f6fe67a4", "novidades": "Corrigi o erro 400 ao resumir mensagens e passei a usar a voz do Google."}
